@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow",
+  "description": "Daily activity and expandable Duolingo learning tracker with progress history and reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

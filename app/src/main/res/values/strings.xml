@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">HabitFlow</string>
+    <string name="dashboard_title">Today\'s Rhythm</string>
+    <string name="dashboard_subtitle">Daily focus &amp; learning</string>
+    <string name="section_main_activities">Daily Activities</string>
+    <string name="section_learning">Learning</string>
+    <string name="duolingo_title">Duolingo</string>
+    <string name="duolingo_subtitle">Languages, Chess &amp; Math</string>
+    <string name="duolingo_empty_title">No learning activities yet</string>
+    <string name="duolingo_empty_body">Tap Add Activity to create your first custom Duolingo learning track.</string>
+    <string name="add_activity">Add Activity</string>
+    <string name="edit_activity">Edit Activity</string>
+    <string name="delete_activity">Remove Activity</string>
+    <string name="reminder_channel_name">Daily Activity Reminders</string>
+    <string name="reminder_channel_description">Customizable daily reminders for your Duolingo and daily activities.</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_hero_illustration">Illustration of daily habits, exercise, and learning</string>
+    <string name="cd_duolingo_banner">Illustration of languages, chess strategy, and mathematics</string>
+</resources>
